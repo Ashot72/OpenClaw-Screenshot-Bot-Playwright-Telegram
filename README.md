@@ -1,6 +1,6 @@
 #### 🚀 Automating Web Screenshots with OpenClaw, Playwright, and Telegram
 
-OpenClaw Screenshot is a Telegram bot that grabs web pages and sends you screenshots completely out of the box. Instead of searching or summarizing websites as text, it opens them in a real browser, captures the visible area, and sends the image back through Telegram.
+OpenClaw Screenshot is a Telegram bot that grabs web pages and sends you screenshots completely out of the box. Instead of searching or summarizing websites as text, it opens them in a real browser, captures the full-page, and sends the image back through Telegram.
 
 You interact with the bot like you would with a person. Ask things like, “Take a screenshot of the Wikipedia homepage,” or “Show me what’s on Google when I search for cats.” The agent determines the correct URL, loads the page in Chromium using Playwright, waits until it’s ready, takes a JPG screenshot, and sends the image to your Telegram chat.
 
