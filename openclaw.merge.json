@@ -1,0 +1,32 @@
+{
+  "_comment": "Reference: these entries have been merged into C:\\Users\\HP\\.openclaw\\openclaw.json",
+  "browser.headless": true,
+  "browser.extraArgs": ["--window-size=5120,2880", "--disable-gpu"],
+  "agents.list.add": {
+    "id": "screenshot-agent",
+    "name": "Screenshot Agent",
+    "workspace": "D:\\OpenClaw\\screenshot",
+    "tools": {
+      "allow": ["browser", "message", "read", "write"],
+      "deny": []
+    }
+  },
+  "bindings.add": {
+    "agentId": "screenshot-agent",
+    "match": {
+      "channel": "telegram",
+      "accountId": "screenshot"
+    }
+  },
+  "channels.telegram.accounts.screenshot": {
+    "dmPolicy": "allowlist",
+    "botToken": "8773702664:AAG1j0jlaTOWFlZAa6kq4Kf82GhFfgJwbgA",
+    "allowFrom": [7066309475],
+    "groupPolicy": "allowlist",
+    "streaming": "off",
+    "mediaMaxMb": 20,
+    "actions": {
+      "sendMessage": true
+    }
+  }
+}
